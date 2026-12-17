@@ -1,0 +1,23 @@
+# Build outputs & downloaded toolchain binaries
+dist/
+staging/
+build_tools/
+*.exe
+*.dll
+*.msix
+*.lib
+*.exp
+*.pfx
+*.cer
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+uv.exe
+
+# Windows / IDE
+Thumbs.db
+desktop.ini
+.DS_Store
